@@ -1,0 +1,9 @@
+# Never commit secrets or private material to this public repo.
+.env
+*.env
+*secret*
+*credential*
+*.pem
+*.key
+id_rsa*
+.DS_Store

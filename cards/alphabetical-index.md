@@ -1,0 +1,96 @@
+# Alphabetical index — 87 cards
+
+☆ Psychologists (42) and Φ Philosophers (45), A–Z by surname.
+
+## Psychologists
+
+- **Alfred Adler** (1870–1937) — Saw people striving from inferiority toward belonging and contribution. ☆
+- **Mary Ainsworth** (1913–1999) — Made attachment visible with the Strange Situation. ☆
+- **Gordon Allport** (1897–1967) — Founded personality trait psychology and studied prejudice.
+- **Albert Bandura** (1925–2021) — Showed we learn by watching, and that believing we can matters. ☆
+- **Russell Barkley** (1949–) — Reframed ADHD as executive-function and self-regulation disorder. ☆
+- **Simon Baron-Cohen** (1958–) — Linked autism to empathy, systemizing, and the extreme male brain. ☆ ⚠️ contested
+- **Aaron Beck** (1921–2021) — Built cognitive therapy on testing thoughts against evidence. ☆
+- **John Bowlby** (1907–1990) — Argued babies are wired to bond, and separation has costs. ☆
+- **Thomas Brown** (1942–) — Modelled ADHD as six clusters of executive-function difficulty. ☆
+- **Raymond Cattell** (1905–1998) — Factored personality into sixteen traits and split intelligence in two. ⚠️ contested
+- **Mihaly Csikszentmihalyi** (1934–2021) — Named flow: absorption where skill meets challenge. ☆
+- **Albert Ellis** (1913–2007) — Argued we disturb ourselves with rigid beliefs about events. ☆
+- **Erik Erikson** (1902–1994) — Extended development across the whole lifespan, identity included. ☆
+- **Hans Eysenck** (1916–1997) — Built the PEN model and tied personality to biology. ☆ ⚠️ contested
+- **Viktor Frankl** (1905–1997) — Built logotherapy on meaning, even in suffering. ☆
+- **Sigmund Freud** (1856–1939) — Built psychoanalysis around the unconscious and the talking cure. ☆ ⚠️ contested
+- **Uta Frith** (1941–) — Brought cognitive science to autism, from theory of mind onward. ☆ ⚠️ contested
+- **Howard Gardner** (1943–) — Proposed intelligence comes in several kinds, not one score. ☆ ⚠️ contested
+- **William James** (1842–1910) — Described consciousness as a stream and asked what the mind is for. ☆
+- **Carl Jung** (1875–1961) — Mapped archetypes, individuation, and the search for wholeness. ☆ ⚠️ contested
+- **Daniel Kahneman** (1934–2024) — Mapped the biases of fast thinking against slow thinking. ☆
+- **Lawrence Kohlberg** (1927–1987) — Mapped stages in how people reason about right and wrong. ⚠️ contested
+- **Bessel van der Kolk** (1943–) — Brought trauma's effects on body and brain to a wide audience. ☆ ⚠️ contested
+- **Marsha Linehan** (1943–) — Created DBT: acceptance and change, held at the same time. ☆
+- **Elizabeth Loftus** (1944–) — Showed memory is reconstructive and suggestion can plant detail. ☆ ⚠️ contested
+- **Abraham Maslow** (1908–1970) — Arranged human needs from survival up to self-actualization. ☆ ⚠️ contested
+- **Stanley Milgram** (1933–1984) — Showed ordinary people obeying authority to apparently harm others. ⚠️ contested
+- **Walter Mischel** (1930–2018) — Ran the marshmallow test and rethought personality and situations. ☆ ⚠️ contested
+- **Ulric Neisser** (1928–2012) — Founded cognitive psychology, then pushed it toward real life.
+- **Ivan Pavlov** (1849–1936) — Showed how signals come to trigger bodily responses by association. ☆
+- **Jean Piaget** (1896–1980) — Charted how children actively construct understanding in stages. ⚠️ contested
+- **Carl Rogers** (1902–1987) — Trusted that empathy and unconditional positive regard heal. ☆
+- **Martin Seligman** (1942–) — Moved from learned helplessness to positive psychology. ☆
+- **Francine Shapiro** (1948–2019) — Developed EMDR for processing traumatic memories. ☆ ⚠️ contested
+- **B. F. Skinner** (1904–1990) — Mapped how consequences shape behaviour through reinforcement. ☆
+- **Edward Thorndike** (1874–1949) — Formulated the law of effect: rewarded acts get stamped in.
+- **Amos Tversky** (1937–1996) — Co-discovered heuristics and how framing bends choice. ☆
+- **Lev Vygotsky** (1896–1934) — Put language, culture, and guided help at the centre of learning. ☆
+- **John B. Watson** (1878–1958) — Launched behaviorism: study what can be observed and conditioned. ⚠️ contested
+- **Lorna Wing** (1928–2014) — Gave autism its spectrum and widened who counts. ☆
+- **Wilhelm Wundt** (1832–1920) — Founded the first psychology laboratory and made the mind measurable.
+- **Philip Zimbardo** (1933–2024) — Ran the Stanford prison experiment and wrote on evil and time. ⚠️ contested
+
+## Philosophers
+
+- **Thomas Aquinas** (1225–1274) — Faith and reason in one system: the Summa Theologica.
+- **Hannah Arendt** (1906–1975) — The banality of evil and the life of action. ⚠️ contested
+- **Aristotle** (384–322 BCE) — Logic, ethics, and eudaimonia: flourishing through cultivated virtue. ☆
+- **Augustine** (354–430) — Time, will, and the City of God: the restless heart seeking rest. ☆
+- **Marcus Aurelius** (121–180) — Meditations: a Stoic emperor's private notebook on impermanence and duty.
+- **Ibn Sina / Avicenna** (980–1037) — The floating man: self-awareness, essence, and existence. ☆
+- **Simone de Beauvoir** (1908–1986) — Ethics of ambiguity and The Second Sex: 'One is not born, but rather becomes, a woman.'
+- **Itzhak Bentov** (1923–1979) — Consciousness and the hologram universe: Stalking the Wild Pendulum. Added by Jay via Simone, Dec 11, 2026. ☆ ⚠️ contested
+- **Albert Camus** (1913–1960) — The absurd: one must imagine Sisyphus happy.
+- **Confucius** (551–479 BCE) — Ren, ritual, and right relationship: becoming humane with others.
+- **Jacques Derrida** (1930–2004) — Deconstruction: texts undo their own hierarchies. ⚠️ contested
+- **René Descartes** (1596–1650) — Cogito ergo sum: 'I think, therefore I am,' and the mind/body split. ☆
+- **Diogenes** (412–323 BCE) — The Cynic with a lantern in daylight, looking for an honest man. ⚠️ contested
+- **Ralph Waldo Emerson** (1803–1882) — Self-reliance and the Over-Soul: trust thyself.
+- **Epictetus** (50–135) — Stoicism: freedom lies in distinguishing what is and isn't in our control. ☆
+- **Epicurus** (341–270 BCE) — Pleasure as absence of pain, taught in the Garden. ☆
+- **Michel Foucault** (1926–1984) — Power/knowledge and discipline: how institutions shape subjects. ☆ ⚠️ contested
+- **Buddha / Siddhartha Gautama** (5th c. BCE) — Suffering, impermanence, and no-self: awakening from craving. ☆ ⚠️ contested
+- **Georg Hegel** (1770–1831) — Dialectic and Spirit: history unfolding through contradiction.
+- **Martin Heidegger** (1889–1976) — Being and Dasein: authenticity in the face of death. ⚠️ contested
+- **Heraclitus** (535–475 BCE) — Everything flows: change, opposites, and the logos.
+- **David Hume** (1711–1776) — Skepticism, habit, and is/ought: reason as slave of the passions. ☆
+- **William James** (1842–1910) — Pragmatism and the stream of consciousness. Cross-link: Psychologists shelf. ☆
+- **Immanuel Kant** (1724–1804) — The categorical imperative and the limits of reason. ☆
+- **Søren Kierkegaard** (1813–1855) — Leap of faith and anxiety: the single individual before God. ☆
+- **Jiddu Krishnamurti** (1895–1986) — Choiceless awareness: truth is a pathless land. ☆ ⚠️ contested
+- **Laozi** (6th c. BCE?) — Tao Te Ching and wu wei: effortless action in accord with the Way. ⚠️ contested
+- **Gottfried Leibniz** (1646–1716) — Monads and the best of all possible worlds; co-inventor of calculus.
+- **John Locke** (1632–1704) — Tabula rasa and natural rights: experience writes the mind. ⚠️ contested
+- **Karl Marx** (1818–1883) — Alienation and historical materialism: who owns the means of production? ⚠️ contested
+- **John Stuart Mill** (1806–1873) — Utilitarianism and liberty: the harm principle.
+- **Friedrich Nietzsche** (1844–1900) — Will to power, amor fati, and the Übermensch; 'God is dead.' ⚠️ contested
+- **Plato** (428–348 BCE) — Forms, the cave, and the Republic: reality beyond appearances.
+- **Jean-Jacques Rousseau** (1712–1778) — The social contract and the general will; nature versus civilization. ⚠️ contested
+- **Rumi** (1207–1273) — Sufi poet-philosopher of love: the reed's lament for its source. ⚠️ contested
+- **Jean-Paul Sartre** (1905–1980) — Existence precedes essence: condemned to be free, fleeing bad faith. ⚠️ contested
+- **Arthur Schopenhauer** (1788–1860) — The world as Will: suffering, denial, and compassion.
+- **Seneca** (4 BCE–65) — Stoic letters on time, death, and using life well. ⚠️ contested
+- **Socrates** (470–399 BCE) — Know thyself: the examined life, pursued through questioning. ⚠️ contested
+- **Baruch Spinoza** (1632–1677) — One substance, God-or-Nature: freedom through understanding necessity. ☆
+- **Henry David Thoreau** (1817–1862) — Walden and civil disobedience: simplify, simplify.
+- **Alan Watts** (1915–1973) — East/West bridge: the taboo against knowing who you are. ☆ ⚠️ contested
+- **Simone Weil** (1909–1943) — Attention as prayer; gravity and grace. ☆ ⚠️ contested
+- **Ludwig Wittgenstein** (1889–1951) — Language games and the limits of language: meaning is use. ☆
+- **Zhuangzi** (369–286 BCE) — The butterfly dream: perspective, transformation, and wandering free. ☆ ⚠️ contested

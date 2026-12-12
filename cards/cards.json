@@ -1,0 +1,2082 @@
+{
+  "meta": {
+    "title": "Book of Everything — Psychologists + Philosophers Directory card content",
+    "prepared": "2026-12-11",
+    "status": "Prep for Sage verification; NOT published to WordPress",
+    "ruling": "Simone Dec 11, 2026: keep ALL entries; neuro/manifestations = bonus info, not a track; contested entries honestly marked",
+    "counts": {
+      "psychologists": 42,
+      "philosophers": 45,
+      "total": 87
+    },
+    "count_note": "Seed file labeled Psychologists '41' but lists 42 distinct names (5+5+6+5+5+10+6). Keep-ALL ruling applied: all 42 retained, none dropped. Philosophers 44+Bentov=45 as labeled.",
+    "wing_suggestion": "The Books (all cards; shelf/section carry the grouping)"
+  },
+  "cards": [
+    {
+      "shelf": "Psychologists",
+      "section": "Foundations",
+      "name": "Wilhelm Wundt",
+      "years": "1832–1920",
+      "wing_suggestion": "The Books",
+      "essence": "Founded the first psychology laboratory and made the mind measurable.",
+      "body": "Wundt opened a laboratory at Leipzig in 1879, often treated as psychology's founding moment as an experimental science. He studied sensation, attention, and reaction time, and trained many early psychologists who carried the field worldwide.",
+      "tags": [
+        "foundations",
+        "experimental psychology",
+        "Leipzig",
+        "attention",
+        "history of psychology"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wilhelm_Wundt",
+        "https://en.wikipedia.org/wiki/History_of_psychology"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Foundations",
+      "name": "William James",
+      "years": "1842–1910",
+      "wing_suggestion": "The Books",
+      "essence": "Described consciousness as a stream and asked what the mind is for.",
+      "body": "James wrote The Principles of Psychology (1890), introducing ideas such as the stream of consciousness and habits as the flywheels of society. A founder of pragmatism, he judged ideas partly by their practical consequences and wrote widely on will, attention, emotion, and religious experience.",
+      "tags": [
+        "foundations",
+        "consciousness",
+        "pragmatism",
+        "habit",
+        "attention",
+        "emotion"
+      ],
+      "neuro_manifestations_thread": "Attention, habit, and will: James treated where attention goes and what habits form as forces that shape a life.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_James",
+        "https://en.wikipedia.org/wiki/Stream_of_consciousness",
+        "https://plato.stanford.edu/entries/william-james/"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Foundations",
+      "name": "Sigmund Freud",
+      "years": "1856–1939",
+      "wing_suggestion": "The Books",
+      "essence": "Built psychoanalysis around the unconscious and the talking cure.",
+      "body": "Freud proposed that unconscious drives and early experiences shape symptoms, dreams, and everyday slips, and he developed free association as a clinical method. His vocabulary — repression, the id, ego, and superego — entered everyday culture even where his specific theory is disputed.",
+      "tags": [
+        "foundations",
+        "psychoanalysis",
+        "unconscious",
+        "talk therapy",
+        "dreams",
+        "Vienna"
+      ],
+      "neuro_manifestations_thread": "Hidden beliefs and patterns: the idea that unexamined inner material steers behaviour remains a live bonus thread, whatever one makes of Freud's specific claims.",
+      "contested": true,
+      "contested_note": "Many specific Freudian claims have weak empirical support and are hard to falsify, and his case interpretations are criticised as selective. His historical influence on talk therapy and culture is not in dispute, and unconscious processing is studied today by other methods.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sigmund_Freud",
+        "https://en.wikipedia.org/wiki/Psychoanalysis"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Foundations",
+      "name": "Carl Jung",
+      "years": "1875–1961",
+      "wing_suggestion": "The Books",
+      "essence": "Mapped archetypes, individuation, and the search for wholeness.",
+      "body": "Jung broke with Freud and developed analytical psychology, with concepts including archetypes, the collective unconscious, the shadow, and individuation. He also coined the terms introversion and extraversion, which later personality psychology took up in more measurable forms.",
+      "tags": [
+        "foundations",
+        "analytical psychology",
+        "archetypes",
+        "individuation",
+        "shadow",
+        "introversion"
+      ],
+      "neuro_manifestations_thread": "Meaning, symbols, and becoming oneself: individuation speaks directly to manifestation as inner integration, not just outer results.",
+      "contested": true,
+      "contested_note": "Archetypes and the collective unconscious are difficult to test empirically, and critics class parts of the system as metaphysics rather than science. His influence on therapy, personality language, and culture is widely acknowledged.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carl_Jung",
+        "https://en.wikipedia.org/wiki/Analytical_psychology"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Foundations",
+      "name": "Alfred Adler",
+      "years": "1870–1937",
+      "wing_suggestion": "The Books",
+      "essence": "Saw people striving from inferiority toward belonging and contribution.",
+      "body": "Adler founded individual psychology, emphasising feelings of inferiority, striving for significance, lifestyle, and Gemeinschaftsgefühl — community feeling. He favoured encouragement, social interest, and practical education over purely intrapsychic explanation.",
+      "tags": [
+        "foundations",
+        "individual psychology",
+        "inferiority",
+        "encouragement",
+        "community feeling",
+        "striving"
+      ],
+      "neuro_manifestations_thread": "Striving and belonging: Adler frames growth as moving from 'not enough' toward contribution, a mindset thread with clear manifestation echoes.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alfred_Adler",
+        "https://en.wikipedia.org/wiki/Individual_psychology"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Behavior & Learning",
+      "name": "Ivan Pavlov",
+      "years": "1849–1936",
+      "wing_suggestion": "The Books",
+      "essence": "Showed how signals come to trigger bodily responses by association.",
+      "body": "Pavlov's work on digestion in dogs led to classical conditioning: a neutral signal paired with food came to elicit salivation on its own. He received the 1904 Nobel Prize in Physiology or Medicine, and conditioning became a foundation for learning theory and some therapies.",
+      "tags": [
+        "learning",
+        "classical conditioning",
+        "association",
+        "physiology",
+        "Nobel Prize"
+      ],
+      "neuro_manifestations_thread": "Triggers and conditioned responses: learned associations help explain why cues can set off body and emotion before conscious thought catches up.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+        "https://en.wikipedia.org/wiki/Classical_conditioning",
+        "https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Behavior & Learning",
+      "name": "John B. Watson",
+      "years": "1878–1958",
+      "wing_suggestion": "The Books",
+      "essence": "Launched behaviorism: study what can be observed and conditioned.",
+      "body": "Watson's 1913 manifesto argued psychology should study observable behaviour rather than introspected mind. His 'Little Albert' study claimed a fear could be conditioned in an infant, and he later applied behaviourist ideas to advertising.",
+      "tags": [
+        "behaviorism",
+        "conditioning",
+        "observable behaviour",
+        "Little Albert",
+        "learning"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "The Little Albert study raises serious ethical concerns, involved one child, and later scholarship questions how durable or clean the conditioning was. Behaviorism's push for observable, testable claims still reshaped the field.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_B._Watson",
+        "https://en.wikipedia.org/wiki/Behaviorism"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Behavior & Learning",
+      "name": "B. F. Skinner",
+      "years": "1904–1990",
+      "wing_suggestion": "The Books",
+      "essence": "Mapped how consequences shape behaviour through reinforcement.",
+      "body": "Skinner developed operant conditioning, showing how reinforcement schedules affect the rate and persistence of behaviour in animals and, by extension, people. His ideas influenced education, behaviour therapy, and applied behaviour analysis, alongside his controversial writings on free will and social design.",
+      "tags": [
+        "behaviorism",
+        "operant conditioning",
+        "reinforcement",
+        "learning",
+        "applied behaviour analysis"
+      ],
+      "neuro_manifestations_thread": "Reinforcement shapes habits: what gets rewarded gets repeated, a practical lever for building routines that support a chosen life.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/B._F._Skinner",
+        "https://en.wikipedia.org/wiki/Operant_conditioning"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Behavior & Learning",
+      "name": "Albert Bandura",
+      "years": "1925–2021",
+      "wing_suggestion": "The Books",
+      "essence": "Showed we learn by watching, and that believing we can matters.",
+      "body": "Bandura's Bobo doll studies demonstrated observational learning, challenging purely reinforcement-based accounts. His later work on self-efficacy — belief in one's capability to organise and execute actions — became central to health, education, and behaviour change.",
+      "tags": [
+        "social learning",
+        "self-efficacy",
+        "observational learning",
+        "modelling",
+        "behaviour change"
+      ],
+      "neuro_manifestations_thread": "Self-efficacy is manifestation-adjacent in the best sense: belief in capability measurably affects effort, persistence, and outcomes.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albert_Bandura",
+        "https://en.wikipedia.org/wiki/Social_learning_theory",
+        "https://en.wikipedia.org/wiki/Self-efficacy"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Behavior & Learning",
+      "name": "Edward Thorndike",
+      "years": "1874–1949",
+      "wing_suggestion": "The Books",
+      "essence": "Formulated the law of effect: rewarded acts get stamped in.",
+      "body": "Thorndike studied trial-and-error learning in animals and proposed that behaviours followed by satisfying consequences are more likely to recur. His work fed into educational psychology, testing, and the later behaviourist tradition.",
+      "tags": [
+        "learning",
+        "law of effect",
+        "trial and error",
+        "educational psychology",
+        "testing"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edward_Thorndike",
+        "https://en.wikipedia.org/wiki/Law_of_effect"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Mind, Development & Difference",
+      "name": "Jean Piaget",
+      "years": "1896–1980",
+      "wing_suggestion": "The Books",
+      "essence": "Charted how children actively construct understanding in stages.",
+      "body": "Piaget observed children building knowledge through schemas, assimilation, and accommodation, proposing stages from sensorimotor to formal operational thought. His constructivist view — children as active builders, not empty vessels — transformed developmental psychology and education.",
+      "tags": [
+        "development",
+        "cognitive development",
+        "schemas",
+        "constructivism",
+        "children"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "Later research finds some competencies earlier than Piaget claimed when tasks are simplified, and development looks less stage-like and more domain-specific than his model. His constructivist influence on developmental science and education remains large.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jean_Piaget",
+        "https://en.wikipedia.org/wiki/Cognitive_development"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Mind, Development & Difference",
+      "name": "Lev Vygotsky",
+      "years": "1896–1934",
+      "wing_suggestion": "The Books",
+      "essence": "Put language, culture, and guided help at the centre of learning.",
+      "body": "Vygotsky argued development is socially mediated: children learn first with others, then internalise, with language as a key tool. His zone of proximal development — what a learner can do with guidance but not yet alone — underpins scaffolding in education.",
+      "tags": [
+        "development",
+        "zone of proximal development",
+        "scaffolding",
+        "language",
+        "culture",
+        "learning"
+      ],
+      "neuro_manifestations_thread": "Scaffolding is a neurodivergence-friendly idea: the right support at the right distance turns 'can't yet' into 'can, with help, then alone.'",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lev_Vygotsky",
+        "https://en.wikipedia.org/wiki/Zone_of_proximal_development"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Mind, Development & Difference",
+      "name": "Erik Erikson",
+      "years": "1902–1994",
+      "wing_suggestion": "The Books",
+      "essence": "Extended development across the whole lifespan, identity included.",
+      "body": "Erikson proposed eight psychosocial stages, each with a tension such as trust versus mistrust or identity versus role confusion. He popularised the idea of an identity crisis and treated adolescence and old age as genuine developmental work, not just waiting rooms.",
+      "tags": [
+        "development",
+        "lifespan",
+        "identity",
+        "psychosocial stages",
+        "adolescence"
+      ],
+      "neuro_manifestations_thread": "Identity across a lifespan: who am I becoming is developmental work at every age, not a one-time adolescent task.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Erik_Erikson",
+        "https://en.wikipedia.org/wiki/Psychosocial_development"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Mind, Development & Difference",
+      "name": "Lawrence Kohlberg",
+      "years": "1927–1987",
+      "wing_suggestion": "The Books",
+      "essence": "Mapped stages in how people reason about right and wrong.",
+      "body": "Kohlberg used moral dilemmas to propose stages of moral reasoning, from avoiding punishment to principled conscience. His framework shaped moral education and sparked major debates about culture, gender, and the gap between reasoning and behaviour.",
+      "tags": [
+        "moral development",
+        "moral reasoning",
+        "dilemmas",
+        "development",
+        "ethics"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "Critics note his original samples were largely male, that the stages may reflect particular cultural values, and that moral reasoning predicts behaviour only loosely; Carol Gilligan argued his scoring undervalued care-based reasoning. His dilemmas still anchor much moral-development research.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lawrence_Kohlberg",
+        "https://en.wikipedia.org/wiki/Moral_development"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Mind, Development & Difference",
+      "name": "Mary Ainsworth",
+      "years": "1913–1999",
+      "wing_suggestion": "The Books",
+      "essence": "Made attachment visible with the Strange Situation.",
+      "body": "Ainsworth devised the Strange Situation procedure and identified patterns of infant attachment, including secure, avoidant, and resistant styles. Her work linked attachment security to sensitive, responsive caregiving and gave attachment theory its main observational tool.",
+      "tags": [
+        "attachment",
+        "Strange Situation",
+        "infancy",
+        "caregiving",
+        "development"
+      ],
+      "neuro_manifestations_thread": "Safety and regulation: secure attachment research shows how a reliable base calms the nervous system enough to explore — a foundation under any manifestation work.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mary_Ainsworth",
+        "https://en.wikipedia.org/wiki/Strange_situation",
+        "https://en.wikipedia.org/wiki/Attachment_theory"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Mind, Development & Difference",
+      "name": "John Bowlby",
+      "years": "1907–1990",
+      "wing_suggestion": "The Books",
+      "essence": "Argued babies are wired to bond, and separation has costs.",
+      "body": "Bowlby built attachment theory from ethology and clinical observation, arguing infants are biologically primed to seek proximity to caregivers. His work on separation and loss influenced hospital visiting, childcare, and later research on relationships across the lifespan.",
+      "tags": [
+        "attachment theory",
+        "separation",
+        "loss",
+        "infancy",
+        "relationships"
+      ],
+      "neuro_manifestations_thread": "Bonding as biology: feeling safely connected is presented as a need, not a weakness — relevant to regulation and belonging for neurodivergent people too.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Bowlby",
+        "https://en.wikipedia.org/wiki/Attachment_theory"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Humanistic & Positive",
+      "name": "Abraham Maslow",
+      "years": "1908–1970",
+      "wing_suggestion": "The Books",
+      "essence": "Arranged human needs from survival up to self-actualization.",
+      "body": "Maslow proposed a hierarchy of needs, from physiological and safety needs through love and esteem to self-actualization, and studied people he saw as exceptionally healthy. He helped found humanistic psychology's focus on growth rather than only pathology.",
+      "tags": [
+        "humanistic psychology",
+        "hierarchy of needs",
+        "self-actualization",
+        "motivation",
+        "growth"
+      ],
+      "neuro_manifestations_thread": "Needs first: safety, rest, food, and belonging are not distractions from manifestation — on Maslow's account they are its ground floor.",
+      "contested": true,
+      "contested_note": "The strict ordering and universality of the hierarchy have weak empirical support, and his self-actualization studies used selectively chosen exemplars. The broader point that unmet basic needs crowd out growth remains influential in psychology and management alike.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abraham_Maslow",
+        "https://en.wikipedia.org/wiki/Self-actualization"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Humanistic & Positive",
+      "name": "Carl Rogers",
+      "years": "1902–1987",
+      "wing_suggestion": "The Books",
+      "essence": "Trusted that empathy and unconditional positive regard heal.",
+      "body": "Rogers developed person-centered therapy, holding that empathy, genuineness, and unconditional positive regard create conditions for growth. He also proposed the fully functioning person and a gap between real and ideal self as a source of distress.",
+      "tags": [
+        "humanistic psychology",
+        "person-centered therapy",
+        "empathy",
+        "unconditional positive regard",
+        "self-concept"
+      ],
+      "neuro_manifestations_thread": "Unconditional positive regard versus masking: Rogers suggests people grow when they no longer have to perform a false self to be accepted.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carl_Rogers",
+        "https://en.wikipedia.org/wiki/Person-centered_therapy"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Humanistic & Positive",
+      "name": "Viktor Frankl",
+      "years": "1905–1997",
+      "wing_suggestion": "The Books",
+      "essence": "Built logotherapy on meaning, even in suffering.",
+      "body": "Frankl, a psychiatrist who survived Nazi concentration camps, wrote Man's Search for Meaning and founded logotherapy. He argued the will to meaning is a primary human drive and that attitude toward unavoidable suffering remains a freedom.",
+      "tags": [
+        "logotherapy",
+        "meaning",
+        "existential psychology",
+        "resilience",
+        "Man's Search for Meaning"
+      ],
+      "neuro_manifestations_thread": "Meaning as a chosen stance: Frankl's thread is manifestation at its starkest — purpose and attitude when circumstances cannot be wished away.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Viktor_Frankl",
+        "https://en.wikipedia.org/wiki/Logotherapy"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Humanistic & Positive",
+      "name": "Martin Seligman",
+      "years": "1942–",
+      "wing_suggestion": "The Books",
+      "essence": "Moved from learned helplessness to positive psychology.",
+      "body": "Seligman's early work on learned helplessness showed how uncontrollable aversive events can teach passivity. He later founded positive psychology, studying strengths, optimism, and well-being, including the PERMA model.",
+      "tags": [
+        "positive psychology",
+        "learned helplessness",
+        "optimism",
+        "strengths",
+        "well-being"
+      ],
+      "neuro_manifestations_thread": "Helplessness can be learned — and so can agency: Seligman's arc runs from passivity to strengths and chosen optimism.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Martin_Seligman",
+        "https://en.wikipedia.org/wiki/Positive_psychology",
+        "https://en.wikipedia.org/wiki/Learned_helplessness"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Humanistic & Positive",
+      "name": "Mihaly Csikszentmihalyi",
+      "years": "1934–2021",
+      "wing_suggestion": "The Books",
+      "essence": "Named flow: absorption where skill meets challenge.",
+      "body": "Csikszentmihalyi studied optimal experience and described flow as deep absorption when challenge and skill are balanced, with clear goals and feedback. His experience-sampling research linked flow to work, play, creativity, and quality of life.",
+      "tags": [
+        "flow",
+        "positive psychology",
+        "creativity",
+        "absorption",
+        "optimal experience"
+      ],
+      "neuro_manifestations_thread": "Flow and deep absorption matter to many neurodivergent people; flow is related to, but not identical with, hyperfocus.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi",
+        "https://en.wikipedia.org/wiki/Flow_(psychology)"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Cognition & Decision",
+      "name": "Daniel Kahneman",
+      "years": "1934–2024",
+      "wing_suggestion": "The Books",
+      "essence": "Mapped the biases of fast thinking against slow thinking.",
+      "body": "With Amos Tversky, Kahneman showed judgement relies on heuristics that produce systematic biases, and co-developed prospect theory of decisions under risk. He received the 2002 Nobel Prize in Economic Sciences and popularised System 1 and System 2 in Thinking, Fast and Slow.",
+      "tags": [
+        "judgement",
+        "heuristics",
+        "cognitive bias",
+        "prospect theory",
+        "System 1 and System 2",
+        "Nobel Prize"
+      ],
+      "neuro_manifestations_thread": "Fast intuition versus slow checking: knowing which system is driving helps separate a genuine signal from a biased first impression.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daniel_Kahneman",
+        "https://en.wikipedia.org/wiki/Prospect_theory",
+        "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Cognition & Decision",
+      "name": "Amos Tversky",
+      "years": "1937–1996",
+      "wing_suggestion": "The Books",
+      "essence": "Co-discovered heuristics and how framing bends choice.",
+      "body": "Tversky, with Kahneman, identified heuristics such as availability and representativeness and showed choices shift with framing. Prospect theory described people as more sensitive to losses than equivalent gains, reshaping economics and decision science.",
+      "tags": [
+        "judgement",
+        "heuristics",
+        "framing",
+        "prospect theory",
+        "decision-making"
+      ],
+      "neuro_manifestations_thread": "Framing changes choices: how a goal or loss is described can move behaviour as much as the facts themselves.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amos_Tversky",
+        "https://en.wikipedia.org/wiki/Prospect_theory",
+        "https://en.wikipedia.org/wiki/Heuristics_in_judgment_and_decision-making"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Cognition & Decision",
+      "name": "Elizabeth Loftus",
+      "years": "1944–",
+      "wing_suggestion": "The Books",
+      "essence": "Showed memory is reconstructive and suggestion can plant detail.",
+      "body": "Loftus's misinformation-effect research showed post-event wording and suggestion can alter what witnesses remember. She became a prominent expert witness and a central figure in debates over recovered memories of trauma.",
+      "tags": [
+        "memory",
+        "false memory",
+        "misinformation effect",
+        "eyewitness testimony",
+        "suggestion"
+      ],
+      "neuro_manifestations_thread": "Memory is rebuilt, not replayed: the stories we tell about the past are partly constructed, which cuts both ways for rewriting a life story.",
+      "contested": true,
+      "contested_note": "Supporters cite well-replicated misinformation findings; critics argue laboratory false memories may not generalise to traumatic autobiographical memory and that her courtroom role in the memory wars was one-sided. The reconstructive nature of memory itself is broadly accepted.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elizabeth_Loftus",
+        "https://en.wikipedia.org/wiki/Misinformation_effect",
+        "https://en.wikipedia.org/wiki/False_memory"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Cognition & Decision",
+      "name": "Ulric Neisser",
+      "years": "1928–2012",
+      "wing_suggestion": "The Books",
+      "essence": "Founded cognitive psychology, then pushed it toward real life.",
+      "body": "Neisser's 1967 book Cognitive Psychology named and organised the new field studying perception, memory, and thinking. He later criticised laboratory artificiality and promoted ecological approaches, including work on flashbulb memories.",
+      "tags": [
+        "cognitive psychology",
+        "perception",
+        "memory",
+        "ecological validity",
+        "flashbulb memory"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ulric_Neisser",
+        "https://en.wikipedia.org/wiki/Cognitive_psychology"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Cognition & Decision",
+      "name": "Howard Gardner",
+      "years": "1943–",
+      "wing_suggestion": "The Books",
+      "essence": "Proposed intelligence comes in several kinds, not one score.",
+      "body": "Gardner's theory of multiple intelligences, introduced in Frames of Minds (1983), listed domains such as linguistic, musical, spatial, and interpersonal intelligence. It proved influential in education's language about varied strengths.",
+      "tags": [
+        "multiple intelligences",
+        "intelligence",
+        "education",
+        "strengths",
+        "Frames of Minds"
+      ],
+      "neuro_manifestations_thread": "Many ways to be smart resonates with neurodivergent strengths, even though the theory itself is contested — bonus info, not settled science.",
+      "contested": true,
+      "contested_note": "Psychometricians note limited empirical support for independent intelligences, overlap with general intelligence, and uneven measurability of some proposed domains. Educators still value it as a prompt to notice varied strengths.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Howard_Gardner",
+        "https://en.wikipedia.org/wiki/Theory_of_multiple_intelligences"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Lorna Wing",
+      "years": "1928–2014",
+      "wing_suggestion": "The Books",
+      "essence": "Gave autism its spectrum and widened who counts.",
+      "body": "Wing, a psychiatrist and parent of an autistic daughter, with Judith Gould showed autistic traits occur across a spectrum and coined the term Asperger syndrome to widen recognition. She co-founded what became the National Autistic Society and pressed for services across the lifespan.",
+      "tags": [
+        "autism",
+        "autism spectrum",
+        "neurodivergence",
+        "diagnosis",
+        "National Autistic Society"
+      ],
+      "neuro_manifestations_thread": "Direct neurodivergence thread: the spectrum concept replaced a narrow stereotype with a wider, more humane map of autistic people.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lorna_Wing",
+        "https://en.wikipedia.org/wiki/Autism_spectrum"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Uta Frith",
+      "years": "1941–",
+      "wing_suggestion": "The Books",
+      "essence": "Brought cognitive science to autism, from theory of mind onward.",
+      "body": "Frith's Autism: Explaining the Enigma framed autism in cognitive terms, including theory-of-mind research with Simon Baron-Cohen and Alan Leslie and the idea of weak central coherence. She has also written on dyslexia and revised her views as autistic voices reshaped the field.",
+      "tags": [
+        "autism",
+        "theory of mind",
+        "central coherence",
+        "dyslexia",
+        "cognitive development"
+      ],
+      "neuro_manifestations_thread": "Direct neurodivergence thread: how autistic minds process detail, context, and other minds — a map many autistic readers test against their own experience.",
+      "contested": true,
+      "contested_note": "The theory-of-mind deficit account is challenged by double-empathy research and by evidence that performance depends heavily on task and context. Frith's role in establishing cognitive research on autism, and her later openness to revision, are widely credited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uta_Frith",
+        "https://en.wikipedia.org/wiki/Theory_of_mind"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Simon Baron-Cohen",
+      "years": "1958–",
+      "wing_suggestion": "The Books",
+      "essence": "Linked autism to empathy, systemizing, and the extreme male brain.",
+      "body": "Baron-Cohen developed the empathizing–systemizing theory, the extreme male brain account of autism, and tools such as the Autism Spectrum Quotient. He directs the Autism Research Centre at Cambridge and has written on empathy and cruelty more broadly.",
+      "tags": [
+        "autism",
+        "empathizing-systemizing",
+        "extreme male brain",
+        "theory of mind",
+        "Autism Spectrum Quotient"
+      ],
+      "neuro_manifestations_thread": "Direct neurodivergence thread, with a caution: systemizing strengths ring true for some autistic people, while the deficit-and-sex framing is disputed.",
+      "contested": true,
+      "contested_note": "Critics argue the extreme male brain and fetal-testosterone claims rest on contested sex-difference evidence, that empathy measures conflate different abilities, and that the framing can stigmatise. Supporters point to systemizing research and the AQ's wide use; the card is marked contested accordingly.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Simon_Baron-Cohen",
+        "https://en.wikipedia.org/wiki/Extreme_male_brain_theory"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Russell Barkley",
+      "years": "1949–",
+      "wing_suggestion": "The Books",
+      "essence": "Reframed ADHD as executive-function and self-regulation disorder.",
+      "body": "Barkley's model treats ADHD as a disorder of executive function and behavioural inhibition, affecting working memory, time sense, and emotional self-regulation. He has written extensively for clinicians, parents, and adults with ADHD, and advocates evidence-based treatment including medication where appropriate.",
+      "tags": [
+        "ADHD",
+        "executive function",
+        "self-regulation",
+        "inhibition",
+        "neurodivergence"
+      ],
+      "neuro_manifestations_thread": "Direct neurodivergence thread: time blindness and self-regulation, not laziness — a reframe many ADHD adults describe as life-changing.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russell_Barkley",
+        "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Thomas Brown",
+      "years": "1942–",
+      "wing_suggestion": "The Books",
+      "essence": "Modelled ADHD as six clusters of executive-function difficulty.",
+      "body": "Brown's model organises ADHD-related executive problems into clusters including activation, focus, effort, emotion, memory, and action. He emphasises that high intelligence does not protect against ADHD and that impairment can be situational.",
+      "tags": [
+        "ADHD",
+        "executive function",
+        "activation",
+        "neurodivergence",
+        "assessment"
+      ],
+      "neuro_manifestations_thread": "Direct neurodivergence thread: knowing a task matters yet being unable to start is framed as an activation problem, not a character flaw.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Brown_(psychologist)",
+        "https://en.wikipedia.org/wiki/Executive_functions"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Aaron Beck",
+      "years": "1921–2021",
+      "wing_suggestion": "The Books",
+      "essence": "Built cognitive therapy on testing thoughts against evidence.",
+      "body": "Beck developed cognitive therapy, later central to CBT, identifying automatic thoughts and cognitive distortions in depression and anxiety. His approach of collaborative empiricism — treating beliefs as hypotheses to test — spread across many disorders.",
+      "tags": [
+        "CBT",
+        "cognitive therapy",
+        "depression",
+        "automatic thoughts",
+        "cognitive distortions"
+      ],
+      "neuro_manifestations_thread": "Beliefs as hypotheses: Beck offers a practical method for catching a limiting thought and checking it, core bonus material for manifestation work.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aaron_Beck",
+        "https://en.wikipedia.org/wiki/Cognitive_therapy"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Albert Ellis",
+      "years": "1913–2007",
+      "wing_suggestion": "The Books",
+      "essence": "Argued we disturb ourselves with rigid beliefs about events.",
+      "body": "Ellis founded rational emotive behavior therapy, summarised in an ABC model where beliefs about an activating event drive consequences. He challenged absolutist 'musts' and 'shoulds' with direct disputation, influencing CBT's development.",
+      "tags": [
+        "REBT",
+        "CBT",
+        "beliefs",
+        "irrational beliefs",
+        "therapy"
+      ],
+      "neuro_manifestations_thread": "Events versus beliefs about events: Ellis is blunt manifestation mechanics — change the must, change the feeling.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albert_Ellis",
+        "https://en.wikipedia.org/wiki/Rational_emotive_behavior_therapy"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Marsha Linehan",
+      "years": "1943–",
+      "wing_suggestion": "The Books",
+      "essence": "Created DBT: acceptance and change, held at the same time.",
+      "body": "Linehan developed dialectical behavior therapy for people with intense emotion dysregulation and self-harm, combining mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness skills. DBT is now used well beyond its original borderline personality disorder focus.",
+      "tags": [
+        "DBT",
+        "emotion regulation",
+        "mindfulness",
+        "distress tolerance",
+        "skills"
+      ],
+      "neuro_manifestations_thread": "Regulation skills for intense nervous systems: DBT's toolkit is widely borrowed by neurodivergent people, and its acceptance-and-change dialectic fits manifestation without self-attack.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marsha_Linehan",
+        "https://en.wikipedia.org/wiki/Dialectical_behavior_therapy"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Francine Shapiro",
+      "years": "1948–2019",
+      "wing_suggestion": "The Books",
+      "essence": "Developed EMDR for processing traumatic memories.",
+      "body": "Shapiro developed eye movement desensitization and reprocessing after noticing eye movements seemed to reduce distress from disturbing thoughts. EMDR became a guideline-supported treatment for PTSD in several countries, delivered through a structured eight-phase protocol.",
+      "tags": [
+        "EMDR",
+        "trauma",
+        "PTSD",
+        "therapy",
+        "memory processing"
+      ],
+      "neuro_manifestations_thread": "Trauma memory processing: stuck memories and the beliefs attached to them are the target, linking healing to what a person can then imagine and do.",
+      "contested": true,
+      "contested_note": "EMDR's efficacy for PTSD is supported in major guidelines, but whether eye movements add anything beyond exposure and other components, and by what mechanism, remains debated. Its origin story is anecdotal, which critics cite and supporters treat as beside the outcome evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Francine_Shapiro",
+        "https://en.wikipedia.org/wiki/Eye_movement_desensitization_and_reprocessing"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Neurodivergence & Clinical",
+      "name": "Bessel van der Kolk",
+      "years": "1943–",
+      "wing_suggestion": "The Books",
+      "essence": "Brought trauma's effects on body and brain to a wide audience.",
+      "body": "Van der Kolk researched PTSD and developmental trauma and wrote The Body Keeps the Score (2014), arguing trauma alters stress systems, memory, and bodily regulation. He advocates body-based approaches alongside talk therapies.",
+      "tags": [
+        "trauma",
+        "PTSD",
+        "The Body Keeps the Score",
+        "body-based therapy",
+        "developmental trauma"
+      ],
+      "neuro_manifestations_thread": "Body and regulation thread: safety in the body as a precondition for change resonates with many neurodivergent and trauma-affected readers.",
+      "contested": true,
+      "contested_note": "Critics argue some claims in his popular writing overstate or simplify the evidence, including literal readings of trauma 'stored' in the body and the strength of support for particular therapies. His role in widening attention to trauma's bodily dimension is widely acknowledged.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bessel_van_der_Kolk",
+        "https://en.wikipedia.org/wiki/The_Body_Keeps_the_Score"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Social & Personality",
+      "name": "Stanley Milgram",
+      "years": "1933–1984",
+      "wing_suggestion": "The Books",
+      "essence": "Showed ordinary people obeying authority to apparently harm others.",
+      "body": "Milgram's obedience experiments found many participants would administer what they believed were dangerous shocks when instructed by an authority figure. The studies reshaped thinking about authority, responsibility, and research ethics.",
+      "tags": [
+        "obedience",
+        "authority",
+        "social psychology",
+        "ethics",
+        "Milgram experiment"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "The studies' ethics, demand characteristics, and interpretation are debated, including whether participants believed the shocks were real or were engaged followers rather than blindly obedient. Modified replications still find substantial obedience to authority.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stanley_Milgram",
+        "https://en.wikipedia.org/wiki/Milgram_experiment"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Social & Personality",
+      "name": "Philip Zimbardo",
+      "years": "1933–2024",
+      "wing_suggestion": "The Books",
+      "essence": "Ran the Stanford prison experiment and wrote on evil and time.",
+      "body": "Zimbardo's 1971 Stanford prison experiment assigned students as guards and prisoners and was stopped early amid abusive behaviour. He later wrote The Lucifer Effect on situational forces and worked on time perspective and heroism.",
+      "tags": [
+        "Stanford prison experiment",
+        "social psychology",
+        "situational forces",
+        "roles",
+        "Lucifer Effect"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "Archival and methodological critiques show demand characteristics, coaching of guards, and selection effects, so the study is not clean evidence that roles alone cause abuse. It remains historically influential and is now taught largely as a cautionary tale.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philip_Zimbardo",
+        "https://en.wikipedia.org/wiki/Stanford_prison_experiment"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Social & Personality",
+      "name": "Gordon Allport",
+      "years": "1897–1967",
+      "wing_suggestion": "The Books",
+      "essence": "Founded personality trait psychology and studied prejudice.",
+      "body": "Allport helped establish personality psychology as the study of individual traits and distinguished cardinal, central, and secondary traits. His The Nature of Prejudice (1954) proposed the contact hypothesis for reducing intergroup bias.",
+      "tags": [
+        "personality",
+        "traits",
+        "prejudice",
+        "contact hypothesis",
+        "social psychology"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gordon_Allport",
+        "https://en.wikipedia.org/wiki/Trait_theory",
+        "https://en.wikipedia.org/wiki/The_Nature_of_Prejudice"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Social & Personality",
+      "name": "Raymond Cattell",
+      "years": "1905–1998",
+      "wing_suggestion": "The Books",
+      "essence": "Factored personality into sixteen traits and split intelligence in two.",
+      "body": "Cattell applied factor analysis to personality, producing the 16PF questionnaire, and distinguished fluid from crystallized intelligence. His work shaped psychometrics and the later Big Five tradition, which reorganised his factors.",
+      "tags": [
+        "personality",
+        "16PF",
+        "factor analysis",
+        "fluid intelligence",
+        "crystallized intelligence",
+        "psychometrics"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "The sixteen-factor structure has not consistently replicated as sixteen, with broader Big Five factors fitting better, and Cattell's writings on eugenics and race are criticised. Factor-analytic personality research and the fluid/crystallized distinction remain influential.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raymond_Cattell",
+        "https://en.wikipedia.org/wiki/16PF_Questionnaire",
+        "https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Social & Personality",
+      "name": "Hans Eysenck",
+      "years": "1916–1997",
+      "wing_suggestion": "The Books",
+      "essence": "Built the PEN model and tied personality to biology.",
+      "body": "Eysenck proposed psychoticism, extraversion, and neuroticism as major personality dimensions and linked extraversion to cortical arousal. A prolific and combative figure, he argued for genetic contributions to personality and intelligence and criticised psychoanalytic therapy's evidence.",
+      "tags": [
+        "personality",
+        "PEN model",
+        "extraversion",
+        "neuroticism",
+        "arousal",
+        "behaviour genetics"
+      ],
+      "neuro_manifestations_thread": "Arousal and stimulation thread: introversion as a nervous-system setting, not a social failure, is a useful neurodivergence-adjacent lens.",
+      "contested": true,
+      "contested_note": "Eysenck's claims on race and intelligence, his interest in astrology and parapsychology, and posthumous data-integrity concerns about some of his medical-psychology papers are criticised. The PEN dimensions and biologically grounded personality research remain part of the field's history.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hans_Eysenck",
+        "https://en.wikipedia.org/wiki/Eysenck_Personality_Questionnaire"
+      ]
+    },
+    {
+      "shelf": "Psychologists",
+      "section": "Social & Personality",
+      "name": "Walter Mischel",
+      "years": "1930–2018",
+      "wing_suggestion": "The Books",
+      "essence": "Ran the marshmallow test and rethought personality and situations.",
+      "body": "Mischel's delay-of-gratification studies with preschoolers became the famous marshmallow test, and his 1968 critique argued behaviour varies more by situation than trait theory allowed. He later integrated person and situation in the cognitive-affective personality system.",
+      "tags": [
+        "delay of gratification",
+        "marshmallow test",
+        "personality",
+        "self-control",
+        "situations"
+      ],
+      "neuro_manifestations_thread": "Self-control as strategy, not willpower: Mischel showed attention tricks change waiting, a practical executive-function lesson.",
+      "contested": true,
+      "contested_note": "Later work finds the marshmallow test's prediction of later outcomes shrinks substantially once family background and socioeconomic factors are controlled. Delay strategies and person–situation interaction remain active research areas.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Walter_Mischel",
+        "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+        "https://en.wikipedia.org/wiki/Delay_of_gratification"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Socrates",
+      "years": "470–399 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "Know thyself: the examined life, pursued through questioning.",
+      "body": "Athenian philosopher known through Plato, Xenophon, and Aristophanes rather than his own writings. His elenchus—testing claims by sustained questioning—made intellectual humility ('I know that I know nothing,' in paraphrase) and care of the soul central to Western philosophy.",
+      "tags": [
+        "examined life",
+        "elenchus",
+        "know thyself",
+        "ethics",
+        "Athens",
+        "intellectual humility"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "He wrote nothing himself, so separating the historical Socrates from Plato's literary portrait (the 'Socratic problem') remains debated.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socrates",
+        "https://plato.stanford.edu/entries/socrates/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Plato",
+      "years": "428–348 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "Forms, the cave, and the Republic: reality beyond appearances.",
+      "body": "Student of Socrates and founder of the Academy, Plato wrote dialogues on metaphysics, ethics, politics, and knowledge. The allegory of the cave and the theory of Forms ask how changing appearances relate to stable truths, while the Republic imagines a just city and soul.",
+      "tags": [
+        "Forms",
+        "allegory of the cave",
+        "Republic",
+        "dialogues",
+        "Academy",
+        "justice"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plato",
+        "https://plato.stanford.edu/entries/plato/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Aristotle",
+      "years": "384–322 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "Logic, ethics, and eudaimonia: flourishing through cultivated virtue.",
+      "body": "Student of Plato and tutor to Alexander the Great, Aristotle systematized logic, biology, metaphysics, rhetoric, and ethics. In the Nicomachean Ethics, eudaimonia—often translated flourishing—is achieved by habitually practicing virtues in accordance with reason.",
+      "tags": [
+        "eudaimonia",
+        "logic",
+        "virtue ethics",
+        "metaphysics",
+        "biology",
+        "habit"
+      ],
+      "neuro_manifestations_thread": "His account of habit and character formation is a genuine ancestor of later thinking about how repeated practice shapes mind and behavior.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aristotle",
+        "https://plato.stanford.edu/entries/aristotle/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Epicurus",
+      "years": "341–270 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "Pleasure as absence of pain, taught in the Garden.",
+      "body": "Founder of Epicureanism, Epicurus taught that death is nothing to us and that simple pleasures, friendship, and freedom from fear make a tranquil life. His atomist physics and ethics aimed at ataraxia, untroubledness, rather than indulgence.",
+      "tags": [
+        "Epicureanism",
+        "ataraxia",
+        "atomism",
+        "friendship",
+        "death",
+        "the Garden"
+      ],
+      "neuro_manifestations_thread": "His therapy of anxiety—examining fears about death and the gods—anticipates later cognitive approaches to distress, though it is philosophy, not clinical treatment.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Epicurus",
+        "https://plato.stanford.edu/entries/epicurus/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Epictetus",
+      "years": "50–135",
+      "wing_suggestion": "The Books",
+      "essence": "Stoicism: freedom lies in distinguishing what is and isn't in our control.",
+      "body": "Born enslaved and later freed, Epictetus taught Stoicism in Nicopolis; his Discourses and Enchiridion survive through his student Arrian. He urged attention to judgments and choices within our power rather than externals beyond it.",
+      "tags": [
+        "Stoicism",
+        "dichotomy of control",
+        "Enchiridion",
+        "freedom",
+        "judgment",
+        "resilience"
+      ],
+      "neuro_manifestations_thread": "His focus on appraisal—events disturb us through our judgments about them—is a real historical influence on later cognitive therapies.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Epictetus",
+        "https://plato.stanford.edu/entries/epictetus/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Marcus Aurelius",
+      "years": "121–180",
+      "wing_suggestion": "The Books",
+      "essence": "Meditations: a Stoic emperor's private notebook on impermanence and duty.",
+      "body": "Roman emperor from 161 to 180, Marcus Aurelius wrote the Meditations in Greek as private self-exhortations, not for publication. The work returns to impermanence, rational fellowship with others, and acting according to nature amid war and plague.",
+      "tags": [
+        "Stoicism",
+        "Meditations",
+        "impermanence",
+        "duty",
+        "Rome",
+        "self-examination"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+        "https://plato.stanford.edu/entries/marcus-aurelius/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Seneca",
+      "years": "4 BCE–65",
+      "wing_suggestion": "The Books",
+      "essence": "Stoic letters on time, death, and using life well.",
+      "body": "Roman Stoic philosopher, playwright, and adviser to Nero, Seneca wrote Letters to Lucilius and essays such as On the Shortness of Life. He treated time as our most precious possession and rehearsed death as a way to live deliberately.",
+      "tags": [
+        "Stoicism",
+        "letters",
+        "time",
+        "death",
+        "On the Shortness of Life",
+        "Rome"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "His immense wealth and service to Nero sit uneasily beside his Stoic teaching on simplicity; historians debate how to judge the gap.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+        "https://plato.stanford.edu/entries/seneca/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Laozi",
+      "years": "6th c. BCE?",
+      "wing_suggestion": "The Books",
+      "essence": "Tao Te Ching and wu wei: effortless action in accord with the Way.",
+      "body": "Traditionally credited as author of the Tao Te Ching, Laozi is associated with the Dao (the Way), wu wei (non-forcing action), and paradoxical reversals—softness overcoming hardness. The text's terse verses have shaped Daoism and much East Asian thought.",
+      "tags": [
+        "Dao",
+        "Tao Te Ching",
+        "wu wei",
+        "Daoism",
+        "paradox",
+        "simplicity"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "His historicity and dates are uncertain; scholars generally treat the Tao Te Ching as a composite text compiled over time rather than one 6th-century author's work.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Laozi",
+        "https://plato.stanford.edu/entries/laozi/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Confucius",
+      "years": "551–479 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "Ren, ritual, and right relationship: becoming humane with others.",
+      "body": "Chinese teacher whose Analects, compiled by followers, center ren (humaneness), li (ritual propriety), filial devotion, and learning. Confucian thought treats self-cultivation and harmonious relationships—family, community, state—as inseparable.",
+      "tags": [
+        "ren",
+        "li",
+        "Analects",
+        "ritual",
+        "filial piety",
+        "self-cultivation"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Confucius",
+        "https://plato.stanford.edu/entries/confucius/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Zhuangzi",
+      "years": "369–286 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "The butterfly dream: perspective, transformation, and wandering free.",
+      "body": "The Zhuangzi, named for its reputed author, uses fables and paradox to loosen fixed distinctions—dreaming he was a butterfly, Zhuang Zhou wakes unsure which he is. It celebrates spontaneity, skillful ease, and seeing from many perspectives.",
+      "tags": [
+        "butterfly dream",
+        "Daoism",
+        "perspective",
+        "paradox",
+        "spontaneity",
+        "transformation"
+      ],
+      "neuro_manifestations_thread": "Its perspectivism is a genuine resource for thinking about how minds frame reality, though it makes no claims about brains or neurodivergence.",
+      "contested": true,
+      "contested_note": "Authorship is layered: the inner chapters are traditionally attributed to Zhuang Zhou, later chapters to followers and editors.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zhuangzi",
+        "https://plato.stanford.edu/entries/zhuangzi/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Buddha / Siddhartha Gautama",
+      "years": "5th c. BCE",
+      "wing_suggestion": "The Books",
+      "essence": "Suffering, impermanence, and no-self: awakening from craving.",
+      "body": "Founder of Buddhism, Siddhartha Gautama taught the Four Noble Truths: suffering (dukkha), its origin in craving, its cessation, and the Noble Eightfold Path. Core doctrines include impermanence (anicca), no-self (anatta), and dependent origination.",
+      "tags": [
+        "Four Noble Truths",
+        "impermanence",
+        "anatta",
+        "dependent origination",
+        "Eightfold Path",
+        "awakening"
+      ],
+      "neuro_manifestations_thread": "Buddhist practices of mindfulness and attention have genuinely influenced modern psychology and contemplative science, with ongoing debate about what transfers outside their original context.",
+      "contested": true,
+      "contested_note": "Exact dates are disputed (traditions differ by a century or more) and the earliest texts were written down centuries after his life, so biographical details are uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gautama_Buddha",
+        "https://plato.stanford.edu/entries/buddha/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Heraclitus",
+      "years": "535–475 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "Everything flows: change, opposites, and the logos.",
+      "body": "Pre-Socratic thinker from Ephesus known through fragments, Heraclitus held that reality is constant flux—'you cannot step into the same river twice,' in Plato's paraphrase. The logos is the underlying order, and opposites are held in tension like a bowstring.",
+      "tags": [
+        "flux",
+        "logos",
+        "opposites",
+        "fragments",
+        "pre-Socratic",
+        "change"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heraclitus",
+        "https://plato.stanford.edu/entries/heraclitus/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Ancient",
+      "name": "Diogenes",
+      "years": "412–323 BCE",
+      "wing_suggestion": "The Books",
+      "essence": "The Cynic with a lantern in daylight, looking for an honest man.",
+      "body": "Diogenes of Sinope, the most famous Cynic, lived in deliberate poverty—tradition says in a large jar—and mocked convention, wealth, and pretension. His shameless public acts were philosophy performed: self-sufficiency over social approval.",
+      "tags": [
+        "Cynicism",
+        "lantern",
+        "self-sufficiency",
+        "convention",
+        "poverty",
+        "shamelessness"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "Most stories about him come from later anecdotal sources, so colorful episodes (the jar, the lantern, meeting Alexander) may be legend rather than fact.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diogenes",
+        "https://plato.stanford.edu/entries/diogenes-cynic/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "Augustine",
+      "years": "354–430",
+      "wing_suggestion": "The Books",
+      "essence": "Time, will, and the City of God: the restless heart seeking rest.",
+      "body": "Bishop of Hippo and author of Confessions and City of God, Augustine explored memory, time ('What then is time?'), free will, and grace. His inward turn—finding God and self through introspection—shaped Western Christianity and philosophy of mind.",
+      "tags": [
+        "Confessions",
+        "City of God",
+        "time",
+        "free will",
+        "grace",
+        "memory"
+      ],
+      "neuro_manifestations_thread": "His analyses of memory, attention, and inner experience are early landmarks in the philosophy of mind.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+        "https://plato.stanford.edu/entries/augustine/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "Thomas Aquinas",
+      "years": "1225–1274",
+      "wing_suggestion": "The Books",
+      "essence": "Faith and reason in one system: the Summa Theologica.",
+      "body": "Dominican friar and scholastic philosopher, Aquinas synthesized Aristotelian philosophy with Christian theology in the Summa Theologica. His 'five ways' argue for God's existence from motion, causation, contingency, degrees of perfection, and purpose.",
+      "tags": [
+        "scholasticism",
+        "Summa Theologica",
+        "five ways",
+        "Aristotle",
+        "natural law",
+        "theology"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+        "https://plato.stanford.edu/entries/aquinas/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "Ibn Sina / Avicenna",
+      "years": "980–1037",
+      "wing_suggestion": "The Books",
+      "essence": "The floating man: self-awareness, essence, and existence.",
+      "body": "Persian polymath whose Canon of Medicine guided medical practice for centuries, Ibn Sina also wrote major works of logic and metaphysics. His 'floating man' thought experiment argues self-awareness persists without sensory input, and he distinguished essence from existence.",
+      "tags": [
+        "floating man",
+        "essence and existence",
+        "Canon of Medicine",
+        "metaphysics",
+        "logic",
+        "Islamic philosophy"
+      ],
+      "neuro_manifestations_thread": "The floating man is a real, much-discussed thought experiment about self-awareness and consciousness, centuries before modern philosophy of mind.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avicenna",
+        "https://plato.stanford.edu/entries/ibn-sina/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "Rumi",
+      "years": "1207–1273",
+      "wing_suggestion": "The Books",
+      "essence": "Sufi poet-philosopher of love: the reed's lament for its source.",
+      "body": "Jalal al-Din Rumi, Persian Sufi poet and founder of the Mevlevi order (the whirling dervishes), wrote the Masnavi and Divan-e Shams. His poetry treats love, longing, and annihilation of the ego as the path to union with the divine.",
+      "tags": [
+        "Sufism",
+        "Masnavi",
+        "love",
+        "poetry",
+        "Mevlevi",
+        "longing"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "Popular English versions are often loose adaptations rather than literal translations, and scholars debate how much his Islamic context is stripped in modern retellings.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rumi",
+        "https://en.wikipedia.org/wiki/Masnavi"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "René Descartes",
+      "years": "1596–1650",
+      "wing_suggestion": "The Books",
+      "essence": "Cogito ergo sum: 'I think, therefore I am,' and the mind/body split.",
+      "body": "French philosopher and mathematician, Descartes sought certainty through methodical doubt in Meditations on First Philosophy. His dualism—mind as thinking substance, body as extended substance—set the modern mind-body problem still debated today.",
+      "tags": [
+        "cogito",
+        "dualism",
+        "mind-body problem",
+        "methodical doubt",
+        "Meditations",
+        "rationalism"
+      ],
+      "neuro_manifestations_thread": "Cartesian dualism is the direct ancestor of today's mind-body and consciousness debates in philosophy and neuroscience.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+        "https://plato.stanford.edu/entries/descartes/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "Baruch Spinoza",
+      "years": "1632–1677",
+      "wing_suggestion": "The Books",
+      "essence": "One substance, God-or-Nature: freedom through understanding necessity.",
+      "body": "Dutch philosopher excommunicated from Amsterdam's Jewish community, Spinoza argued in the Ethics that God and Nature are one substance, everything following necessarily from it. Freedom, for him, is understanding that necessity and mastering the passions through reason.",
+      "tags": [
+        "monism",
+        "God-or-Nature",
+        "Ethics",
+        "necessity",
+        "affects",
+        "pantheism"
+      ],
+      "neuro_manifestations_thread": "His theory of the affects—how emotions arise and can be transformed by understanding—has genuinely influenced later psychology and neuroscience writing.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baruch_Spinoza",
+        "https://plato.stanford.edu/entries/spinoza/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "Gottfried Leibniz",
+      "years": "1646–1716",
+      "wing_suggestion": "The Books",
+      "essence": "Monads and the best of all possible worlds; co-inventor of calculus.",
+      "body": "German polymath who independently developed calculus, Leibniz proposed monads—simple, windowless substances mirroring the universe—and argued this is the best of all possible worlds. His principle of sufficient reason asks why anything exists at all.",
+      "tags": [
+        "monads",
+        "best possible world",
+        "calculus",
+        "sufficient reason",
+        "optimism",
+        "logic"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+        "https://plato.stanford.edu/entries/leibniz/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "John Locke",
+      "years": "1632–1704",
+      "wing_suggestion": "The Books",
+      "essence": "Tabula rasa and natural rights: experience writes the mind.",
+      "body": "English philosopher whose Essay Concerning Human Understanding argued the mind begins as a blank slate, furnished by sensation and reflection. His political works on consent, property, and toleration influenced liberal democracy and the American founding.",
+      "tags": [
+        "tabula rasa",
+        "empiricism",
+        "natural rights",
+        "consent",
+        "toleration",
+        "Essay"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "His involvement in colonial ventures and writings on property and slavery are debated by historians alongside his role in liberal thought.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Locke",
+        "https://plato.stanford.edu/entries/locke/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "David Hume",
+      "years": "1711–1776",
+      "wing_suggestion": "The Books",
+      "essence": "Skepticism, habit, and is/ought: reason as slave of the passions.",
+      "body": "Scottish empiricist whose Treatise of Human Nature questioned causation (we see constant conjunction, not necessary connection), the self (a bundle of perceptions), and miracles. He distinguished 'is' from 'ought' and grounded morality in sentiment.",
+      "tags": [
+        "empiricism",
+        "causation",
+        "bundle theory",
+        "is-ought",
+        "skepticism",
+        "habit"
+      ],
+      "neuro_manifestations_thread": "His account of habit and association, and the bundle theory of self, are genuine touchstones in cognitive science and philosophy of mind.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Hume",
+        "https://plato.stanford.edu/entries/hume/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Medieval & Early Modern",
+      "name": "Jean-Jacques Rousseau",
+      "years": "1712–1778",
+      "wing_suggestion": "The Books",
+      "essence": "The social contract and the general will; nature versus civilization.",
+      "body": "Genevan philosopher whose Social Contract opens 'Man is born free, and everywhere he is in chains.' Rousseau argued legitimate authority rests on the general will, and in Émile and his Discourses questioned how civilization corrupts natural goodness.",
+      "tags": [
+        "social contract",
+        "general will",
+        "Émile",
+        "natural goodness",
+        "education",
+        "chains"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "The 'noble savage' label often attached to him is a simplification he did not quite hold, and his legacy is debated across revolutionary and authoritarian readings.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+        "https://plato.stanford.edu/entries/rousseau/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Immanuel Kant",
+      "years": "1724–1804",
+      "wing_suggestion": "The Books",
+      "essence": "The categorical imperative and the limits of reason.",
+      "body": "Kant's Critique of Pure Reason argued the mind structures experience through forms like space, time, and the categories, so we know phenomena, not things-in-themselves. His ethics centers the categorical imperative: act only on maxims you can will as universal law, treating persons as ends.",
+      "tags": [
+        "categorical imperative",
+        "Critique of Pure Reason",
+        "phenomena",
+        "autonomy",
+        "Enlightenment",
+        "duty"
+      ],
+      "neuro_manifestations_thread": "His claim that the mind actively structures experience is a real ancestor of constructivist ideas in cognitive science.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Immanuel_Kant",
+        "https://plato.stanford.edu/entries/kant/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Georg Hegel",
+      "years": "1770–1831",
+      "wing_suggestion": "The Books",
+      "essence": "Dialectic and Spirit: history unfolding through contradiction.",
+      "body": "German idealist whose Phenomenology of Spirit traces consciousness developing through conflict—famously master and slave—toward self-knowledge. Hegel saw history as the progressive realization of freedom, an idea later thinkers adopted, inverted, and contested.",
+      "tags": [
+        "dialectic",
+        "Phenomenology of Spirit",
+        "master-slave",
+        "history",
+        "idealism",
+        "freedom"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel",
+        "https://plato.stanford.edu/entries/hegel/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Arthur Schopenhauer",
+      "years": "1788–1860",
+      "wing_suggestion": "The Books",
+      "essence": "The world as Will: suffering, denial, and compassion.",
+      "body": "Schopenhauer argued reality's inner nature is blind, striving Will, making suffering fundamental and satisfaction fleeting. Relief comes through aesthetic contemplation, compassion for fellow sufferers, and denying the will—ideas he drew partly from Indian philosophy.",
+      "tags": [
+        "Will",
+        "suffering",
+        "compassion",
+        "pessimism",
+        "aesthetics",
+        "denial of the will"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arthur_Schopenhauer",
+        "https://plato.stanford.edu/entries/schopenhauer/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Søren Kierkegaard",
+      "years": "1813–1855",
+      "wing_suggestion": "The Books",
+      "essence": "Leap of faith and anxiety: the single individual before God.",
+      "body": "Danish philosopher often called the father of existentialism, Kierkegaard wrote under pseudonyms on anxiety, despair, and faith—Abraham's leap in Fear and Trembling. He opposed abstract systems with the existing individual's subjective truth.",
+      "tags": [
+        "existentialism",
+        "anxiety",
+        "leap of faith",
+        "despair",
+        "pseudonyms",
+        "subjectivity"
+      ],
+      "neuro_manifestations_thread": "His phenomenology of anxiety and despair is a genuine influence on later existential psychology.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard",
+        "https://plato.stanford.edu/entries/kierkegaard/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Karl Marx",
+      "years": "1818–1883",
+      "wing_suggestion": "The Books",
+      "essence": "Alienation and historical materialism: who owns the means of production?",
+      "body": "Marx analyzed capitalism in Das Kapital and, with Engels, the Communist Manifesto: workers alienated from their labor, history driven by material conditions and class conflict. His critique of political economy remains influential across economics, sociology, and politics.",
+      "tags": [
+        "alienation",
+        "historical materialism",
+        "capitalism",
+        "class conflict",
+        "Das Kapital",
+        "Manifesto"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "His legacy is sharply debated: supporters distinguish his critique from later regimes, critics link Marxist theory to 20th-century authoritarian states and their human costs.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karl_Marx",
+        "https://plato.stanford.edu/entries/marx/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Friedrich Nietzsche",
+      "years": "1844–1900",
+      "wing_suggestion": "The Books",
+      "essence": "Will to power, amor fati, and the Übermensch; 'God is dead.'",
+      "body": "German philosopher who diagnosed modern nihilism after the 'death of God' and proposed amor fati—love of one's fate—and self-overcoming toward the Übermensch. Works like Thus Spoke Zarathustra and On the Genealogy of Morality use aphorism and polemic against herd morality.",
+      "tags": [
+        "will to power",
+        "amor fati",
+        "Übermensch",
+        "nihilism",
+        "genealogy",
+        "eternal recurrence"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "His sister edited and promoted his work in ways later used by Nazi propaganda; scholars debate how far that appropriation distorted his thought, including his stated opposition to antisemitism.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+        "https://plato.stanford.edu/entries/nietzsche/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "William James",
+      "years": "1842–1910",
+      "wing_suggestion": "The Books",
+      "essence": "Pragmatism and the stream of consciousness. Cross-link: Psychologists shelf.",
+      "body": "American philosopher and psychologist whose Principles of Psychology coined 'stream of consciousness' and whose pragmatism judges ideas by their practical fruits. The Varieties of Religious Experience studied mysticism and conversion with unusual sympathy. Cross-link: he also appears on the Psychologists shelf.",
+      "tags": [
+        "pragmatism",
+        "stream of consciousness",
+        "Principles of Psychology",
+        "religious experience",
+        "cross-link Psychologists shelf",
+        "radical empiricism"
+      ],
+      "neuro_manifestations_thread": "Directly foundational: his psychology of consciousness, attention, habit, and emotion bridges this shelf and the Psychologists shelf.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_James",
+        "https://plato.stanford.edu/entries/james/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "John Stuart Mill",
+      "years": "1806–1873",
+      "wing_suggestion": "The Books",
+      "essence": "Utilitarianism and liberty: the harm principle.",
+      "body": "British philosopher who refined Bentham's utilitarianism—actions right in proportion as they promote happiness—and defended free speech and individuality in On Liberty. With Harriet Taylor Mill he also argued for women's equality in The Subjection of Women.",
+      "tags": [
+        "utilitarianism",
+        "On Liberty",
+        "harm principle",
+        "free speech",
+        "women's equality",
+        "happiness"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+        "https://plato.stanford.edu/entries/mill/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Henry David Thoreau",
+      "years": "1817–1862",
+      "wing_suggestion": "The Books",
+      "essence": "Walden and civil disobedience: simplify, simplify.",
+      "body": "American transcendentalist who lived two years at Walden Pond and wrote Walden on deliberate living and self-reliance. His essay 'Civil Disobedience,' refusing a tax over slavery and the Mexican-American War, later influenced Gandhi and Martin Luther King Jr.",
+      "tags": [
+        "Walden",
+        "civil disobedience",
+        "transcendentalism",
+        "simplicity",
+        "nature",
+        "conscience"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+        "https://plato.stanford.edu/entries/thoreau/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Enlightenment to Existential",
+      "name": "Ralph Waldo Emerson",
+      "years": "1803–1882",
+      "wing_suggestion": "The Books",
+      "essence": "Self-reliance and the Over-Soul: trust thyself.",
+      "body": "American essayist and lecturer at the center of transcendentalism, Emerson urged self-reliance, nonconformity, and direct spiritual experience over inherited forms. Essays like 'Nature,' 'Self-Reliance,' and 'The Over-Soul' shaped American individualism.",
+      "tags": [
+        "self-reliance",
+        "transcendentalism",
+        "Over-Soul",
+        "Nature",
+        "nonconformity",
+        "essays"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
+        "https://plato.stanford.edu/entries/emerson/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Ludwig Wittgenstein",
+      "years": "1889–1951",
+      "wing_suggestion": "The Books",
+      "essence": "Language games and the limits of language: meaning is use.",
+      "body": "Austrian-British philosopher whose Tractatus Logico-Philosophicus mapped language onto facts—'whereof one cannot speak, thereof one must be silent'—and whose later Philosophical Investigations treated meaning as use within language games and forms of life.",
+      "tags": [
+        "language games",
+        "Tractatus",
+        "meaning as use",
+        "family resemblance",
+        "forms of life",
+        "silence"
+      ],
+      "neuro_manifestations_thread": "His later work on language, rule-following, and private language is a genuine influence on philosophy of mind and cognitive science debates.",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein",
+        "https://plato.stanford.edu/entries/wittgenstein/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Martin Heidegger",
+      "years": "1889–1976",
+      "wing_suggestion": "The Books",
+      "essence": "Being and Dasein: authenticity in the face of death.",
+      "body": "German philosopher whose Being and Time analyzed Dasein—human being-there—thrown into a world, anxious before death, called to authenticity. His later work turned to technology, dwelling, and poetry as ways Being discloses itself.",
+      "tags": [
+        "Being",
+        "Dasein",
+        "authenticity",
+        "Being and Time",
+        "anxiety",
+        "technology"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "He joined the Nazi Party in 1933 and served as a university rector under the regime; how deeply Nazism shaped his philosophy remains a major scholarly and moral debate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Martin_Heidegger",
+        "https://plato.stanford.edu/entries/heidegger/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Jean-Paul Sartre",
+      "years": "1905–1980",
+      "wing_suggestion": "The Books",
+      "essence": "Existence precedes essence: condemned to be free, fleeing bad faith.",
+      "body": "French existentialist whose Being and Nothingness argued humans have no fixed essence and must create themselves through choices, a freedom we evade in bad faith. He later fused existentialism with Marxism and refused the 1964 Nobel Prize in Literature.",
+      "tags": [
+        "existentialism",
+        "bad faith",
+        "freedom",
+        "Being and Nothingness",
+        "responsibility",
+        "atheism"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "His political commitments—including periods of support for communist regimes and controversial statements on violence—remain debated alongside his philosophy of freedom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+        "https://plato.stanford.edu/entries/sartre/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Simone de Beauvoir",
+      "years": "1908–1986",
+      "wing_suggestion": "The Books",
+      "essence": "Ethics of ambiguity and The Second Sex: 'One is not born, but rather becomes, a woman.'",
+      "body": "French philosopher and writer whose The Second Sex analyzed how women are made 'the Other' and laid foundations for modern feminism. The Ethics of Ambiguity defended freedom that wills itself and others' freedom amid irreducible uncertainty.",
+      "tags": [
+        "The Second Sex",
+        "feminism",
+        "the Other",
+        "ambiguity",
+        "existentialism",
+        "freedom"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+        "https://plato.stanford.edu/entries/beauvoir/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Albert Camus",
+      "years": "1913–1960",
+      "wing_suggestion": "The Books",
+      "essence": "The absurd: one must imagine Sisyphus happy.",
+      "body": "French-Algerian writer and philosopher of the absurd, Camus argued in The Myth of Sisyphus that we must live without appeal to false consolations, in revolt and lucidity. Novels like The Stranger and The Plague explore indifference, solidarity, and moral choice.",
+      "tags": [
+        "absurd",
+        "Sisyphus",
+        "revolt",
+        "The Stranger",
+        "The Plague",
+        "lucidity"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": false,
+      "contested_note": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albert_Camus",
+        "https://plato.stanford.edu/entries/camus/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Hannah Arendt",
+      "years": "1906–1975",
+      "wing_suggestion": "The Books",
+      "essence": "The banality of evil and the life of action.",
+      "body": "German-American political theorist whose Origins of Totalitarianism analyzed terror and ideology, and whose Eichmann in Jerusalem coined 'the banality of evil' for thoughtless bureaucratic wrongdoing. The Human Condition prized action, speech, and plurality in public life.",
+      "tags": [
+        "banality of evil",
+        "totalitarianism",
+        "action",
+        "plurality",
+        "Eichmann",
+        "political theory"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "Her Eichmann reporting and 'banality of evil' thesis were and remain contested, including by historians who stress Eichmann's ideological commitment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hannah_Arendt",
+        "https://plato.stanford.edu/entries/arendt/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Michel Foucault",
+      "years": "1926–1984",
+      "wing_suggestion": "The Books",
+      "essence": "Power/knowledge and discipline: how institutions shape subjects.",
+      "body": "French philosopher-historian of madness, prisons, clinics, and sexuality, Foucault argued power is productive, circulating through knowledge and institutions rather than only repressing. Concepts like biopower, panoptic discipline, and genealogy reshaped social theory.",
+      "tags": [
+        "power/knowledge",
+        "discipline",
+        "biopower",
+        "genealogy",
+        "Discipline and Punish",
+        "sexuality"
+      ],
+      "neuro_manifestations_thread": "His histories of psychiatry and normalization are genuinely relevant to how neurodivergent people get categorized and governed, though he wrote about institutions, not neurology.",
+      "contested": true,
+      "contested_note": "His political positions and personal conduct, and the empirical accuracy of some historical claims, are debated by scholars and biographers.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Michel_Foucault",
+        "https://plato.stanford.edu/entries/foucault/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Jacques Derrida",
+      "years": "1930–2004",
+      "wing_suggestion": "The Books",
+      "essence": "Deconstruction: texts undo their own hierarchies.",
+      "body": "French philosopher who developed deconstruction, reading texts for binary oppositions—speech/writing, presence/absence—that undermine themselves. Works like Of Grammatology and Writing and Difference influenced literary theory, architecture, law, and theology.",
+      "tags": [
+        "deconstruction",
+        "différance",
+        "Of Grammatology",
+        "binary oppositions",
+        "textuality",
+        "post-structuralism"
+      ],
+      "neuro_manifestations_thread": "",
+      "contested": true,
+      "contested_note": "His style and claims drew sharp criticism, including the 1992 Cambridge honorary-degree controversy; supporters and critics still dispute deconstruction's rigor and value.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jacques_Derrida",
+        "https://plato.stanford.edu/entries/derrida/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Simone Weil",
+      "years": "1909–1943",
+      "wing_suggestion": "The Books",
+      "essence": "Attention as prayer; gravity and grace.",
+      "body": "French philosopher, teacher, and activist who worked in factories and wrote on affliction, attention, and decreation—emptying the self so grace and truth can enter. Gravity and Grace and The Need for Roots, published posthumously, joined mysticism to social critique.",
+      "tags": [
+        "attention",
+        "gravity and grace",
+        "affliction",
+        "decreation",
+        "mysticism",
+        "The Need for Roots"
+      ],
+      "neuro_manifestations_thread": "Her account of attention as a moral and spiritual discipline is a real resource for thinking about attention, without being a theory of ADHD or neurology.",
+      "contested": true,
+      "contested_note": "Her death at 34 amid self-denial and illness, and her complex writings on Judaism and Christianity, are interpreted very differently by biographers.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Simone_Weil",
+        "https://plato.stanford.edu/entries/simone-weil/"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Alan Watts",
+      "years": "1915–1973",
+      "wing_suggestion": "The Books",
+      "essence": "East/West bridge: the taboo against knowing who you are.",
+      "body": "British-American writer and lecturer who popularized Zen Buddhism, Daoism, and Hindu thought for Western audiences in books like The Way of Zen and The Book: On the Taboo Against Knowing Who You Are. His radio talks framed the self as inseparable from the universe it observes.",
+      "tags": [
+        "Zen",
+        "Daoism",
+        "East-West",
+        "The Book",
+        "self",
+        "popularizer"
+      ],
+      "neuro_manifestations_thread": "His explorations of consciousness and the self genuinely influenced later popular writing on meditation and mind, as interpretation rather than research.",
+      "contested": true,
+      "contested_note": "Scholars criticize some of his popularizations as oversimplified or inaccurate about source traditions, even as readers credit him as a gateway.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alan_Watts",
+        "https://en.wikipedia.org/wiki/The_Book:_On_the_Taboo_Against_Knowing_Who_You_Are"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Jiddu Krishnamurti",
+      "years": "1895–1986",
+      "wing_suggestion": "The Books",
+      "essence": "Choiceless awareness: truth is a pathless land.",
+      "body": "Indian speaker and writer, groomed by the Theosophical Society as a coming World Teacher, who dissolved that order in 1929 and spent decades dialoguing on fear, conditioning, and choiceless awareness. He rejected gurus, methods, and organized belief, including his own following.",
+      "tags": [
+        "choiceless awareness",
+        "conditioning",
+        "pathless land",
+        "dialogue",
+        "fear",
+        "Theosophy"
+      ],
+      "neuro_manifestations_thread": "His emphasis on observing thought and conditioning without judgment genuinely parallels themes in mindfulness and self-inquiry, presented as inquiry, not science.",
+      "contested": true,
+      "contested_note": "Claims made about him by Theosophists, and his own reported experiences, are matters of belief and biography rather than verified fact.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+        "https://en.wikipedia.org/wiki/Krishnamurti_Foundation"
+      ]
+    },
+    {
+      "shelf": "Philosophers",
+      "section": "Modern & Contemporary",
+      "name": "Itzhak Bentov",
+      "years": "1923–1979",
+      "wing_suggestion": "The Books",
+      "essence": "Consciousness and the hologram universe: Stalking the Wild Pendulum. Added by Jay via Simone, Dec 11, 2026.",
+      "body": "Czech-born engineer and inventor who, in Stalking the Wild Pendulum (1977) and A Cosmic Book, proposed a holographic, oscillatory model linking meditation, consciousness, and physics—an engineer-mystic bridge between physics and meditation. Added by Jay via Simone, Dec 11, 2026; shelved here in Modern & Contemporary.",
+      "tags": [
+        "consciousness",
+        "holographic universe",
+        "Stalking the Wild Pendulum",
+        "meditation",
+        "physics",
+        "added by Jay"
+      ],
+      "neuro_manifestations_thread": "His work is explicitly about consciousness and meditation, though as speculative synthesis rather than established neuroscience.",
+      "contested": true,
+      "contested_note": "His physics-of-consciousness model is speculative and not accepted as established science; it is included as a bridge text between engineering, meditation, and metaphysics, not as verified theory.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Itzhak_Bentov",
+        "https://en.wikipedia.org/wiki/Stalking_the_Wild_Pendulum"
+      ]
+    }
+  ]
+}
